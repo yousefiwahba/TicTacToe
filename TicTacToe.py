@@ -3,7 +3,6 @@ import sys
 import pygame
 import numpy as np
 import random
-from pygame.examples.go_over_there import CIRCLE_RADIUS
 
 from constants import *
 
@@ -111,7 +110,7 @@ class AI:
                     max_eval = eval
                     best_move = (row, col)
 
-            return min_eval, best_move
+            return max_eval, best_move
 
         elif not maximizing:
             min_eval = 100
