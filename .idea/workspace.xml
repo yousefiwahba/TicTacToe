@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c3d6a927-b728-4a81-bce0-3710d9ce9ce3" name="Changes" comment="First Commit but has an issue">
+    <list default="true" id="c3d6a927-b728-4a81-bce0-3710d9ce9ce3" name="Changes" comment="Completed AI and added some other feature and final touches">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/TicTacToe.py" beforeDir="false" afterPath="$PROJECT_DIR$/TicTacToe.py" afterDir="false" />
     </list>
@@ -89,7 +89,8 @@
       <workItem from="1766172524345" duration="1127000" />
       <workItem from="1766274484697" duration="2185000" />
       <workItem from="1766319029540" duration="12927000" />
-      <workItem from="1766366860684" duration="1465000" />
+      <workItem from="1766366860684" duration="11495000" />
+      <workItem from="1766403250382" duration="197000" />
     </task>
     <task id="LOCAL-00001" summary="First Commit but has an issue">
       <option name="closed" value="true" />
@@ -99,7 +100,23 @@
       <option name="project" value="LOCAL" />
       <updated>1766366728267</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="solved the issue">
+      <option name="closed" value="true" />
+      <created>1766368587093</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1766368587093</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Completed AI and added some other feature and final touches">
+      <option name="closed" value="true" />
+      <created>1766371545510</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1766371545510</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -118,11 +135,29 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="First Commit but has an issue" />
-    <option name="LAST_COMMIT_MESSAGE" value="First Commit but has an issue" />
+    <MESSAGE value="solved the issue" />
+    <MESSAGE value="Completed AI and added some other feature and final touches" />
+    <option name="LAST_COMMIT_MESSAGE" value="Completed AI and added some other feature and final touches" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/TicTacToe.py</url>
+          <line>205</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/TicTacToe.py</url>
+          <line>89</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PythonProject$main.coverage" NAME="main Coverage Results" MODIFIED="1766172828077" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$constants.coverage" NAME="constants Coverage Results" MODIFIED="1766358158921" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$TicTacToe.coverage" NAME="TicTacToe Coverage Results" MODIFIED="1766368067245" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$TicTacToe.coverage" NAME="TicTacToe Coverage Results" MODIFIED="1766403286487" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

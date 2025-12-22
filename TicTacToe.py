@@ -51,7 +51,7 @@ class Board:
                 color = CIRC_COLOR if self.squares[1][1] == 2 else CROSS_COLOR
                 iPos = (20,20)
                 fPos = (WIDTH - 20,HEIGHT - 20)
-                pygame.draw.line(screen, color, iPos, fPos, LINE_WIDTH)
+                pygame.draw.line(screen, color, iPos, fPos, CROSS_WIDTH)
             return self.squares[1][1]
 
         # ascending diagonal
@@ -60,7 +60,7 @@ class Board:
                 color = CIRC_COLOR if self.squares[1][1] == 2 else CROSS_COLOR
                 iPos = (20, HEIGHT - 20)
                 fPos = (WIDTH - 20, 20)
-                pygame.draw.line(screen, color, iPos, fPos, LINE_WIDTH)
+                pygame.draw.line(screen, color, iPos, fPos, CROSS_WIDTH)
             return self.squares[1][1]
 
         # no win yet
@@ -86,7 +86,6 @@ class Board:
 
     def isempty(self):
         return self.marked_sqrs == 0
-
 
 class AI:
 
@@ -208,10 +207,10 @@ class Game:
         self.player = self.player % 2 + 1
 
     def change_gamemode(self):
-        self.gamemode = 'ai' if self.player == 'pvp' else 'pvp'
+        self.gamemode = 'ai' if self.gamemode == 'pvp' else 'pvp'
 
     def isover(self):
-        return self.board.final_state() != 0 or self.board.isfull()
+        return self.board.final_state(show=True) != 0 or self.board.isfull()
 
     def reset(self):
         self.__init__()
