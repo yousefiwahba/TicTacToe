@@ -170,28 +170,30 @@ import random      # For random AI move selection
 
 ### Constants File
 
-The code imports from a `constants.py` file which should contain:
+The code imports from a `constants.py` file, which contains:
 
 ```python
-# Board dimensions
-WIDTH = 600      # Window width in pixels
-HEIGHT = 600     # Window height in pixels
-ROWS = 3         # Number of rows in grid
-COLS = 3         # Number of columns in grid
-SQSIZE = WIDTH // COLS  # Size of each square
+WIDTH = 600
+HEIGHT = 600
 
-# Colors (RGB format)
-BG_COLOR = (28, 170, 156)      # Background color
-LINE_COLOR = (23, 145, 135)    # Grid line color
-CIRC_COLOR = (239, 231, 200)   # Circle (O) color
-CROSS_COLOR = (66, 66, 66)     # Cross (X) color
+COLS = 3
+ROWS = 3
+SQSIZE = WIDTH // COLS
 
-# Dimensions
-LINE_WIDTH = 15    # Grid line thickness
-CIRC_WIDTH = 15    # Circle line thickness
-CROSS_WIDTH = 20   # Cross line thickness
-RADIUS = 60        # Circle radius
-OFFSET = 50        # Offset from square edges for drawing marks
+LINE_WIDTH = 15
+CIRC_WIDTH = 15
+CROSS_WIDTH = 20
+
+RADIUS = SQSIZE // 4
+
+OFFSET = 50
+
+#COLORS
+BG_COLOR = (82, 109, 130)
+LINE_COLOR = (157, 178, 191)
+CIRC_COLOR = (221, 230, 237)
+CROSS_COLOR = (39, 55, 77)
+
 ```
 
 ### Pygame Initialization
@@ -835,12 +837,7 @@ def next_turn(self):
 **Purpose:** Toggles between AI and PvP modes.
 
 **Implementation:**
-```python
-def change_gamemode(self):
-    self.gamemode = 'ai' if self.player == 'pvp' else 'pvp'
-```
 
-**Note:** There's a bug in this implementation. It should be:
 ```python
 def change_gamemode(self):
     self.gamemode = 'ai' if self.gamemode == 'pvp' else 'pvp'
